@@ -1,0 +1,9 @@
+{
+  "nome_cliente": "João Silva",
+  "origem_cliente": "MS",
+  "numero_nota_fiscal": "NF-2024-001",
+  "valor_total_nota": 5000.0,
+  "quantidade_itens": 10,
+  "aliquota_icms_percentual": "12%",
+  "valor_icms_reais": 600.0
+}
